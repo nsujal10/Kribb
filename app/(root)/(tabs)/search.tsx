@@ -8,7 +8,7 @@ import {
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { Ionicons } from "@expo/vector-icons";
-import { useEffect, useState } from "react";
+ import { useEffect, useState, useCallback } from "react";
 import { supabase } from "@/lib/supabase";
 import { Property } from "@/types";
 import { useFilterStore } from "@/store/filterStore";

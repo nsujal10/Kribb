@@ -1,4 +1,4 @@
-import { useUserStore } from "../../store/userStore";
+import { useUserStore } from "@/store/userStore";
 import { NativeTabs, Icon, Label } from "expo-router/unstable-native-tabs";
 
 export default function TabsLayout() {
