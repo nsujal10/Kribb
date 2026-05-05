@@ -22,10 +22,14 @@ export default function FeaturedCard({ property }: { property: Property }) {
     >
       {/* Image */}
       <Image
-        source={{ uri: property.images[0] }}
-        className="w-full h-44"
+        source={{ uri: property.images.length > 0 
+          ? {uri: property.images[0]}
+          : require("@/assets/images/kribb.png"),
+        }}
+        className="w-28 h-28"
         resizeMode="cover"
       />
+
 
       {/* Badge */}
       <View className="absolute top-3 left-3 bg-white/90 px-3 py-1 rounded-full">
